@@ -23,8 +23,12 @@ By default it exports the newest 3 versions of each CAFD plus the versions in yo
 your BimmerCode backups. **Export every CAFD version** in [Settings](@/getting-started/settings.md) exports them all.
 
 ## Apply names
-After you edit names (`my_names.tsv`, `names\*.tsv`) press **Apply names**. It takes a few seconds and also refreshes
-the definitions E-Sys built on demand. Then reopen the CAFD in E-Sys.
+After you edit names (`my_names.tsv`, `names\*.tsv`) press **Apply names**. It takes a few seconds, refreshes the
+definitions E-Sys built on demand and, if you have one, the full build. It doesn't need a full build. Then reopen the
+CAFD in E-Sys.
+
+After a [definitions update](@/names/updates.md) or a [launcher update](@/updating/launcher.md) you don't need to
+press it: OpenLauncher applies the installed names to your definitions by itself.
 
 ## Check contributions
 Checks the names and definition XMLs before you contribute them; see

@@ -9,16 +9,16 @@ its free, non-invasive launcher for modern versions of E-Sys: it brings those na
 anything in your E-Sys install. The database has been brought up to date to cover most G- and F-chassis coding
 definitions and parameters, along with FA / VO option codes.
 
-**Downloads:** [![stable](https://img.shields.io/github/v/release/shamair28/OpenCAFDMap?label=stable)](https://github.com/shamair28/OpenCAFDMap/releases/latest) [![v3 release candidate](https://img.shields.io/github/v/release/shamair28/OpenCAFDMap?include_prereleases&label=v3%20RC&color=e5383b)](https://github.com/shamair28/OpenCAFDMap/releases?q=prerelease%3Atrue&expanded=true)
+**Downloads:** [![stable](https://img.shields.io/github/v/release/shamair28/OpenCAFDMap?label=stable)](https://github.com/shamair28/OpenCAFDMap/releases/latest) [![v3 preview](https://img.shields.io/github/v/release/shamair28/OpenCAFDMap?filter=v3.*&include_prereleases&sort=semver&label=v3%20preview&color=e5383b)](https://github.com/shamair28/OpenCAFDMap/releases?q=prerelease%3Atrue&expanded=true) [![v2](https://img.shields.io/github/v/release/shamair28/OpenCAFDMap?filter=v2.*&sort=semver&label=v2&color=6e7781)](https://github.com/shamair28/OpenCAFDMap/releases?q=%22%28v2%29%22&expanded=true)
 
 It also adds a few quality-of-life features, all accessible from inside E-Sys:
 
 - **Compare NCD**: two NCDs side by side, with the differences highlighted
 - **Cheat Sheet**: cheat sheets right next to the FDL editor
 - **FA / VO and SVT auto-backup**: every FA and SVT you read from the car is saved automatically
-- **[FA Helper](@/tools/fa-helper/index.md)** (v3): edit the vehicle order with every option checked against
+- **[FA Helper](@/tools/fa-helper/index.md)**: edit the vehicle order with every option checked against
   the type key, conflicts and the CAFDs your psdzdata has, backed by 8,456 type keys that ship with OpenLauncher
-- **[DTC](@/tools/dtc/index.md)** (v3): read the car's fault codes in E-Sys and clear them after coding
+- **[DTC](@/tools/dtc/index.md)**: read the car's fault codes in E-Sys and clear them after coding
 
 Where the database falls short, names and parameters are dynamically calculated to fill in the gaps.
 
@@ -29,13 +29,9 @@ It <strong>should</strong> work on all Java 8 and Java 11 builds of E-Sys (<a hr
 but universal compatibility hasn't been guaranteed yet.
 </div>
 
-![OpenLauncher v3.0.0-rc.1: dark theme with a sidebar, the Launch card, status cards, Definitions and Updates](openlauncher-v3.0.0-rc.1.png)
+![OpenLauncher v3: dark theme with a sidebar, the Launch card, status cards, Definitions and Updates](openlauncher-v3.0.0-rc.1.png)
 
-*OpenLauncher v3.0.0-rc.1 ([release candidate](@/updating/v3-preview.md))*
-
-![OpenLauncher v2.3.4: paths, definitions, tools, folders and updates in one window](openlauncher-v2.3.4.png)
-
-*OpenLauncher v2.3 (current stable release)*
+*OpenLauncher v3*
 
 ## Who it's for
 
@@ -48,7 +44,8 @@ OpenLauncher doesn't try to be one.
 ## Built to stay out of the way
 
 - **Layout-verified names:** BMW's names are only applied where a function's exact byte layout matches, so they never
-  land on bits that moved between software versions.
+  land on bits that moved between software versions. A name that isn't proven for your CAFD version ends in ` (?)`;
+  see [Names and labels](@/e-sys/names-and-labels/index.md#names-ending-in).
 - **Read-only renaming:** names are changed in E-Sys's tree in memory only. Nothing is patched into E-Sys, and the
   renaming never changes coding data or anything E-Sys sends to the car.
 - **Versioned FA / SVT backups:** every FA and SVT read from the car is saved, and older copies are kept rather than

@@ -25,4 +25,19 @@ OpenLauncher:
 - **BMW-style placeholders** for everything not named yet: `<Group>_<start>_<end>_<mask>`, for example
   `PfFesMaster_9_9_255`.
 
+## Names ending in (?)
+A name ending in ` (?)` isn't proven for the CAFD version you have open: check it before coding. Its comment says
+where it came from:
+
+- **E-Sys Plus's reference CAFDs.** Most names for current CAFDs. E-Sys Plus looks names up by position, so
+  OpenLauncher only uses one where the setting's position, every one of its values and, for on/off switches, its
+  coding rules and neighbours match.
+- **Another version of the same CAFD**, where this version's layout wasn't packaged. BMW sometimes reuses bits
+  between versions.
+- **Names files, cheat sheets and contributed definitions** on versions they weren't made for.
+
+Names without the mark are BMW's own for that layout and version, names someone checked for that version, or your
+own `my_names.tsv`. Where BMW renamed a setting between versions, your version gets its own name; a version that
+wasn't packaged gets the nearest one, marked.
+
 See [Names and definitions](@/names/_index.md) for coverage and how the sources rank.

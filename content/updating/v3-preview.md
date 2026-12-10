@@ -1,26 +1,28 @@
 +++
-title = "v3 release candidate"
+title = "Previews, v2 and launch options"
 weight = 3
 +++
 
-OpenLauncher v3 is a release candidate: a new dark design, **Launch options**, the [FA Helper](@/tools/fa-helper/index.md)
-and [DTC](@/tools/dtc/index.md). Until it ships as 3.0.0 it's published as a GitHub
-[pre-release](https://github.com/shamair28/OpenCAFDMap/releases), so normal updates and setup keep installing the
-stable release until you choose to try it.
+OpenLauncher v3 is the current release: a dark design, **Launch options**, the [FA Helper](@/tools/fa-helper/index.md)
+and [DTC](@/tools/dtc/index.md). Each install follows its own line: v3 installs update to newer v3 releases, and v2
+installs keep getting v2 releases until you switch.
 
-## Try it
-In OpenLauncher 2.3.4 or newer: **Updates → Try OpenLauncher v3**.
+## Coming from v2
+In OpenLauncher 2.3.4 or newer: **Updates → Try OpenLauncher v3**, or run the setup from the
+[latest release](https://github.com/shamair28/OpenCAFDMap/releases/latest); it asks whether to upgrade to v3 or stay
+on v2. Your workspace and settings are kept, and edited name files are backed up first.
 
-- **Release install:** installs the newest v3 release candidate into the same folder. Your workspace and settings are kept,
-  and edited name files are backed up first.
-- **Git clone:** switches the clone to the `testing` branch. Uncommitted changes go to a git stash and local commits
-  to a backup branch first.
+## Try the preview
+Upcoming v3 versions are published early as GitHub [pre-releases](https://github.com/shamair28/OpenCAFDMap/releases?q=prerelease%3Atrue&expanded=true).
+In v3: **Updates → Try the preview**.
 
-While you're on v3, **Update launcher** offers newer release candidates, and 3.0.0 once it's out.
+- **Release install:** installs the newest preview into the same folder. While you're on it, **Update launcher**
+  offers newer previews and stable releases.
+- **Git clone:** switches the clone to the `v3-testing` branch. Uncommitted changes go to a git stash and local
+  commits to a backup branch first.
 
-## Go back
-In v3: **Updates → Back to stable**. It installs the latest stable release (or switches a git clone back to `main`).
-Your workspace is kept. Launch options are reset to their defaults (everything on) once v2 saves its settings.
+**Updates → Back to stable** installs the newest stable release (or switches a git clone back to `main`). Your
+workspace is kept either way.
 
 ## Launch options
 Under **Start E-Sys**, **Launch options** chooses what E-Sys gets when OpenLauncher starts it. Changes apply from the
@@ -38,4 +40,9 @@ next E-Sys start.
 
 ## Without OpenLauncher
 Download `OpenLauncher-Setup.bat` from the latest stable release and run it with the environment variable
-`OCM_SETUP_TAG` set to the release's tag (for example `v3.0.0-rc.4`). See [Install](@/getting-started/install.md).
+`OCM_SETUP_TAG` set to the release's tag (for example `v3.0.1`, or a preview's tag). See
+[Install](@/getting-started/install.md).
+
+## Going back to v2
+Run setup with `OCM_SETUP_TAG` set to a v2 tag (for example `v2.3.11`). If v2 then saves its settings, v3's launch
+options are reset to their defaults (everything on).

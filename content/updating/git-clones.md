@@ -3,8 +3,8 @@ title = "Git clones"
 weight = 2
 +++
 
-A git clone follows `origin/main` instead of releases (or `origin/testing` while it runs the
-[v3 release candidate](@/updating/v3-preview.md)). Git must be on `PATH`.
+A git clone follows `origin/main` instead of releases (or `origin/v3-testing` while it runs the
+[preview](@/updating/v3-preview.md#try-the-preview)). Git must be on `PATH`.
 
 - **Update launcher** runs `git pull --ff-only`, then restarts OpenLauncher.
 - **Force update** also works when a plain pull can't run (local edits or commits). It first saves everything, then
@@ -14,3 +14,6 @@ A git clone follows `origin/main` instead of releases (or `origin/testing` while
 
 `workspace\` and `config.json` are git-ignored, so git never touches them. Definition updates in a clone also use
 `git pull --ff-only`.
+
+A clone has no `VERSION` file, so new launcher code alone doesn't make OpenLauncher re-apply names to your
+definitions; new definitions do. After pulling code that changes how names are applied, press **Apply names**.

@@ -3,7 +3,7 @@ title = "DTC"
 weight = 5
 +++
 
-**v3.** DTC is part of [OpenLauncher v3](@/updating/v3-preview.md), currently a release candidate.
+**v3.** DTC is part of OpenLauncher v3. On v2? See [Coming from v2](@/updating/v3-preview.md#coming-from-v2).
 
 Read the car's fault codes (DTCs) in E-Sys, and clear them after coding. E-Sys doesn't clear faults after **Code**;
 BimmerCode does, and DTC does the same.

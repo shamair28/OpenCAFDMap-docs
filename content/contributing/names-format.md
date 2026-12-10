@@ -29,5 +29,8 @@ cafd_id   address  start  end  mask       value_hex  name                    com
 - **comment**: **where the name comes from** (screenshot of tool X, BimmerCode diff, coding table, forum thread).
   This lets others judge and verify it.
 
-Names don't depend on the software version. A row applies to every version of that CAFD that has a function with
-exactly that address, byte range and mask.
+A row applies to every version of that CAFD that has a function with exactly that address, byte range and mask, and
+is shown with ` (?)` on versions nobody checked. When a name only holds for some versions (a datagroup rebuilt in a
+new main version, a bit reused), put it in `names\versioned\<ECU>.tsv` with a 9th column, **versions** (`062`,
+`062_010_106`, `062-`, `-052`, `052-061`, comma separated). It's applied to those versions only, without the mark.
+Details: [CONTRIBUTING.md](https://github.com/shamair28/OpenCAFDMap/blob/main/CONTRIBUTING.md#names-for-some-cafd-versions-only).

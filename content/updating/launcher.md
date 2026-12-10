@@ -14,5 +14,9 @@ folder OpenLauncher is installed in, even if that isn't the default folder.
 If the release's definitions are older than the ones you had, OpenLauncher offers the newer definitions again right
 after.
 
+On the first start after an update, OpenLauncher applies the installed names to the definitions you already have,
+including the ones E-Sys built on demand, so new names and fixes reach them without pressing **Apply names**.
+It takes a moment; **Start E-Sys** is available again when it's done.
+
 Running setup again does the same. A source checkout without a `VERSION` file (not a release install) can't update
 itself: install a release, or use a [git clone](@/updating/git-clones.md).

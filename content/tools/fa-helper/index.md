@@ -3,7 +3,7 @@ title = "FA Helper"
 weight = 4
 +++
 
-**v3.** The FA Helper is part of [OpenLauncher v3](@/updating/v3-preview.md), currently a release candidate.
+**v3.** The FA Helper is part of OpenLauncher v3. On v2? See [Coming from v2](@/updating/v3-preview.md#coming-from-v2).
 
 A vehicle order (FA / VO) editor inside E-Sys. Options (SALAPA), HO-words and E-words are tick lists with their
 titles, and every change is checked as you make it: is the option offered for this type key and build date, does it
