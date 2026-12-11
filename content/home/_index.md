@@ -26,7 +26,9 @@ Where the database falls short, names and parameters are dynamically calculated 
 <strong style="color: #4fd18a;">Compatibility</strong><br>
 Tested with <strong>E-Sys 25.10</strong> and <strong>E-Sys 3.35.3</strong> on Windows, with Python 3.10 or newer.
 It <strong>should</strong> work on all Java 8 and Java 11 builds of E-Sys (<a href="../e-sys/versions/">check the version list</a>),
-but universal compatibility hasn't been guaranteed yet.
+but universal compatibility hasn't been guaranteed yet.<br>
+<strong>E-Sys 26.x (Java 17):</strong> experimental, with the <a href="https://github.com/shamair28/OpenCAFDMap/releases/tag/v3.0.1.2">3.0.1.2 side build</a>
+(<a href="../e-sys/versions/#e-sys-26-x-java-17">how to install it</a>).
 </div>
 
 ![OpenLauncher v3: dark theme with a sidebar, the Launch card, status cards, Definitions and Updates](openlauncher-v3.0.0-rc.1.png)
