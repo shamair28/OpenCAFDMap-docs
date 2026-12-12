@@ -20,7 +20,25 @@ Settings are saved to `config.json` next to OpenLauncher. It isn't shared and is
 | **Export every CAFD version** | Exports all versions instead of the newest 3 plus the versions in your E-Sys folders and backups. |
 | **Try anyway** | Allows Cheat Sheet **Apply** on E-Sys versions OpenLauncher wasn't tested with. |
 
-**E-Sys connection target:** pick your chassis code (`F82`, `G20`, ...) and it shows the target to select when you
-connect in E-Sys (F82: `F020 (F20)`, G20: `S18A`).
+## Main series and E-Sys connection target
+BMW gives every chassis two codes, and they often look alike. They come from different BMW data and go in
+different places:
+
+- **Main series** (the setting above) groups the CAFDs and vehicle profiles a chassis uses. It decides which CAFDs
+  OpenLauncher names and labels.
+- **E-Sys connection target** is what you select in E-Sys when connecting. It's the first part of the car's I-step
+  (`S18A-26-11-520` → `S18A`).
+
+| Chassis | Main series (Settings) | E-Sys connection target |
+|---|---|---|
+| F82 (M4) | `F030` | `F020` (E-Sys lists it as `F20`) |
+| F87 (M2) | `F020` | `F020` (`F20`) |
+| G20 (3 Series) | `G020` | `S18A` |
+| G80 (M3) | `G020` | `S18A` |
+| G01 (X3) | `G001` | `S15A` |
+
+The two codes differ for 78 of the 175 chassis psdzdata has connection data for. Under the settings, the
+**chassis lookup** gives the connection target for your chassis code; the main series dropdown lists the chassis
+in each main series.
 
 E-Sys UI scale and language only apply to E-Sys started by OpenLauncher; E-Sys's own settings (`config\Esys.properties`) aren't changed. If the language picked here differs from E-Sys's own, a few texts E-Sys builds later through PsdZ (for example in a TAL) might still come out in E-Sys's own language.
