@@ -24,8 +24,8 @@ Settings are saved to `config.json` next to OpenLauncher. It isn't shared and is
 BMW gives every chassis two codes, and they often look alike. They come from different BMW data and go in
 different places:
 
-- **Main series** (the setting above) groups the CAFDs and vehicle profiles a chassis uses. It decides which CAFDs
-  OpenLauncher names and labels.
+- **Main series** (the setting above) groups the CAFDs and vehicle profiles a chassis uses. OpenLauncher works out
+  value labels for it (see below).
 - **E-Sys connection target** is what you select in E-Sys when connecting. It's the first part of the car's I-step
   (`S18A-26-11-520` → `S18A`).
 
@@ -40,5 +40,19 @@ different places:
 The two codes differ for 78 of the 175 chassis psdzdata has connection data for. Under the settings, the
 **chassis lookup** gives the connection target for your chassis code; the main series dropdown lists the chassis
 in each main series.
+
+### What the main series changes in E-Sys
+- **Value labels.** A value's label shows the options that select it, for example `wert_02 aktiv [SA5AC]`.
+  OpenLauncher works them out from the CAFD's coding rules with your main series' FA→FP mapping (read once from your
+  psdzdata) and the **Reference vehicle** setting. With the wrong main series, labels lose their option codes or
+  show `[n/a ...]`.
+- **Where definitions are kept:** `workspace\definitions\<main series>\`. After changing the main series, each CAFD
+  is labelled again the first time you open it.
+- **Build definitions** reads that main series' CAFDs.
+- **Not affected:** names (they belong to the CAFD and its layout, whatever the main series), the vehicle profile's
+  labels (they follow the profile's own main series), your coding data and what E-Sys connects to.
+
+For example, labelling one G20 CAFD as `F030` instead of `G020` kept all 3,056 names and changed 1,511 value labels:
+`R_GANG_AKUSTIK_ENABLE` went from `aktiv [SA807]` to `aktiv [n/a here]`.
 
 E-Sys UI scale and language only apply to E-Sys started by OpenLauncher; E-Sys's own settings (`config\Esys.properties`) aren't changed. If the language picked here differs from E-Sys's own, a few texts E-Sys builds later through PsdZ (for example in a TAL) might still come out in E-Sys's own language.
