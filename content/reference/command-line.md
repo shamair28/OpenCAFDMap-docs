@@ -3,7 +3,25 @@ title = "Command line"
 weight = 1
 +++
 
-Run from the install folder:
+Run these in the folder OpenLauncher is in.
+
+## v4
+Everything is in `OpenLauncher.exe`; `OpenLauncher.exe --help` lists it all.
+
+```
+OpenLauncher.exe pipeline build | names | check    same as OpenLauncher's buttons
+OpenLauncher.exe esys launch                       start E-Sys with Open CAFD Map
+OpenLauncher.exe esys check-agent                  what does this E-Sys version lack?
+OpenLauncher.exe runtime-defs --all                rebuild the definitions E-Sys made on demand
+OpenLauncher.exe defdb search 5AC --cafd 000043AF  query the definition DB
+OpenLauncher.exe bc-tool show latest:BDC_BODY3 --group 3221
+OpenLauncher.exe cod-import --sheet                BimmerCode backup diffs -> a sheet to name
+OpenLauncher.exe check-names --db                  which names match your DB
+OpenLauncher.exe updater [--update]                check for (or install) definition updates
+OpenLauncher.exe updater --launcher [--update] [--tag v4.0.0-beta.3]   the same for OpenLauncher itself
+```
+
+## v3
 
 ```
 python ocm\pipeline.py build | names | check     same as OpenLauncher's buttons

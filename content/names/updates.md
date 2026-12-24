@@ -4,6 +4,7 @@ weight = 3
 +++
 
 New names and definition files are merged into the repository all the time; you don't need to reinstall to get them.
+v2, v3 and v4 all get the same ones.
 OpenLauncher's definitions button under **Updates**:
 
 - **Check for updates.** Also runs quietly when OpenLauncher opens. The label shows your installed definitions
@@ -16,10 +17,11 @@ OpenLauncher's definitions button under **Updates**:
      and the Backup Editor use them straight away.
 - **Definitions up to date.** Nothing to do; clicking checks again.
 
-Your workspace (DB, settings, `my_names.tsv`) is never touched. The definitions version (for example `2026.11.13.5`)
+Your workspace (DB, settings, `my_names.tsv`) is never touched. The definitions version (for example `2026.12.23.2`)
 is bumped automatically on GitHub after every merged contribution.
 
 Updates only ever come from the Open CAFD Map repository on GitHub, over HTTPS. The source is fixed in the code and
 can't be changed in the settings.
 
-Command line: `python ocm\updater.py` checks, `python ocm\updater.py --update` updates.
+Command line: `OpenLauncher.exe updater` checks and `OpenLauncher.exe updater --update` updates in v4. In v3 it's
+`python ocm\updater.py`, with the same `--update`.

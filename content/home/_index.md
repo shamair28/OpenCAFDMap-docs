@@ -4,62 +4,83 @@ weight = 1
 sort_by = "weight"
 +++
 
-**Open CAFD Map** is an open-source project that maps BMW's coding data back to readable names. **OpenLauncher** is
-its free, non-invasive launcher for modern versions of E-Sys: it brings those names into E-Sys without changing
-anything in your E-Sys install. The database has been brought up to date to cover most G- and F-chassis coding
-definitions and parameters, along with FA / VO option codes.
+**OpenLauncher** is a free, open-source launcher for BMW E-Sys. It brings readable coding names back to F- and
+G-chassis CAFDs and adds a few tools E-Sys doesn't have, without installing anything into E-Sys. **Open CAFD Map** is
+the name data behind it.
 
-**Downloads:** [![stable](https://img.shields.io/github/v/release/shamair28/OpenCAFDMap?label=stable)](https://github.com/shamair28/OpenCAFDMap/releases/latest) [![v3 preview](https://img.shields.io/github/v/release/shamair28/OpenCAFDMap?filter=v3.*&include_prereleases&sort=semver&label=v3%20preview&color=e5383b)](https://github.com/shamair28/OpenCAFDMap/releases?q=prerelease%3Atrue&expanded=true) [![v2](https://img.shields.io/github/v/release/shamair28/OpenCAFDMap?filter=v2.*&sort=semver&label=v2&color=6e7781)](https://github.com/shamair28/OpenCAFDMap/releases?q=%22%28v2%29%22&expanded=true)
+**Downloads:** [![v4 beta](https://img.shields.io/github/v/release/shamair28/OpenCAFDMap?filter=v4.*&include_prereleases&sort=semver&label=v4%20beta&color=e5383b)](https://github.com/shamair28/OpenCAFDMap/releases?q=v4+prerelease%3Atrue&expanded=true) [![v3 stable](https://img.shields.io/github/v/release/shamair28/OpenCAFDMap?label=v3%20stable)](https://github.com/shamair28/OpenCAFDMap/releases/latest)
 
-It also adds a few quality-of-life features, all accessible from inside E-Sys:
+## OpenLauncher v4
 
-- **Compare NCD**: two NCDs side by side, with the differences highlighted
-- **Cheat Sheet**: cheat sheets right next to the FDL editor
-- **FA / VO and SVT auto-backup**: every FA and SVT you read from the car is saved automatically
-- **[FA Helper](@/tools/fa-helper/index.md)**: edit the vehicle order with every option checked against
-  the type key, conflicts and the CAFDs your psdzdata has, backed by 8,456 type keys that ship with OpenLauncher
-- **[DTC](@/tools/dtc/index.md)**: read the car's fault codes in E-Sys and clear them after coding
+![OpenLauncher v4: a dark window with Start E-Sys, status cards, Definitions and Updates](openlauncher-v4.0.0-beta.3.png)
 
-Where the database falls short, names and parameters are dynamically calculated to fill in the gaps.
+v4 is OpenLauncher rewritten from the ground up in Rust. It's in beta, and it's going to replace v3.
+
+- **One program.** Extract it and start `OpenLauncher.exe`. No Python, no setup.
+- **Much faster in E-Sys.** Names are there as soon as a file opens. In v3 they follow 0.7 to 2.8 seconds later, and
+  E-Sys freezes while they're added.
+- **E-Sys 25.x and 26.x**, with nothing extra to turn on or download.
+- **Updates itself.** Press **Update launcher**. If a new version doesn't start, the one you had is put back.
+- **The same names as v3**, checked on 4,460 CAFDs, and the same tools.
+
+[Get v4](@/v4/install.md) · [What's different from v3](@/v4/_index.md) ·
+[Tell us how it went](https://github.com/shamair28/OpenCAFDMap/discussions/30)
+
+## Which one should I get?
+
+| | v4 (beta) | v3 (stable) |
+|---|---|---|
+| **Get it if** | you want the speed, or E-Sys 26.x, and don't mind reporting a bug | you want the stable version |
+| **Needs** | nothing else | Python 3.10 or newer (setup installs it) |
+| **Names in E-Sys 25.10** | with the file | 0.7 to 2.8 seconds after it |
+| **E-Sys 26.x** | yes | from [v3.1.0](@/updating/v3-preview.md#v3-1-0-beta), which is still a preview |
+| **Tools in E-Sys** | all of them | all of them |
+| **Installs to** | any new folder, next to v3 | `%LOCALAPPDATA%\OpenCAFDMap` |
+
+You can have both: they don't touch each other. Name updates reach both at the same time.
+
+[Get v3](@/getting-started/install.md) · On v2? See [Coming from v2](@/updating/v3-preview.md#coming-from-v2)
+
+## What you get in E-Sys
+
+- **[Names and value labels](@/e-sys/names-and-labels/index.md)** in the CAF / FDL trees and the vehicle profile
+- **[Compare NCD](@/tools/compare-ncd.md)**: two NCDs side by side, with the differences highlighted
+- **[Cheat Sheet](@/tools/cheat-sheet.md)**: cheat sheets right next to the FDL editor, checked against your CAFD
+- **[FA Helper](@/tools/fa-helper/index.md)**: edit the vehicle order with every option checked against the type key,
+  conflicts and the CAFDs your psdzdata has
+- **[DTC](@/tools/dtc/index.md)**: read the car's fault codes and clear them after coding
+- **[FA / SVT auto-backup](@/tools/fa-svt-backup.md)**: every FA and SVT you read from the car is saved
+
+Outside E-Sys there's the **[BimmerCode Backup Editor](@/backup-editor/_index.md)**, for iOS and Android backups.
 
 <div style="border-left: 4px solid #2e9e5b; background: #13261b; padding: 12px 16px; margin: 1.2em 0; border-radius: 0 4px 4px 0;">
 <strong style="color: #4fd18a;">Compatibility</strong><br>
-Tested with <strong>E-Sys 25.10</strong> and <strong>E-Sys 3.35.3</strong> on Windows, with Python 3.10 or newer.
-It <strong>should</strong> work on all Java 8 and Java 11 builds of E-Sys (<a href="../e-sys/versions/">check the version list</a>),
-but universal compatibility hasn't been guaranteed yet.<br>
-<strong>E-Sys 26.x (Java 17):</strong> experimental, with the <a href="https://github.com/shamair28/OpenCAFDMap/releases/tag/v3.0.1.2">3.0.1.2 side build</a>
-(<a href="../e-sys/versions/#e-sys-26-x-java-17">how to install it</a>).
+Tested on Windows with <strong>E-Sys 25.10</strong>, <strong>26.04</strong>, <strong>26.10</strong> and
+<strong>3.35.3</strong>. What works on which version is in the <a href="../e-sys/versions/">version list</a>.
 </div>
 
-![OpenLauncher v3: dark theme with a sidebar, the Launch card, status cards, Definitions and Updates](openlauncher-v3.0.0-rc.1.png)
+## Names for about 90% of G20 settings
 
-*OpenLauncher v3*
+Current psdzdata ships CAFDs without names, so E-Sys shows a tree of dots. After the update of December 23, 2026 only
+10% of the settings in G020-series CAFDs and 1% in F030-series CAFDs are left with a placeholder. Values are labelled
+with the options that select them, worked out from BMW's own coding rules. See [Coverage](@/names/coverage/index.md).
 
-## Who it's for
+Most of the names for newer cars come from E-Sys Plus's lists. A name that isn't proven for your CAFD version ends in
+` (?)`: check those before coding. See [Names and labels](@/e-sys/names-and-labels/index.md#names-ending-in).
 
-OpenLauncher is for people who code with E-Sys and want it to show BMW's real names wherever they exist, plus an
-essential set of quality-of-life tools, free and unlocked.
+## Built to stay out of the way
+
+- **Nothing is installed into E-Sys.** Names are changed in E-Sys's tree in memory only. That never changes coding
+  data or anything E-Sys sends to the car. [How it works](@/e-sys/how-it-works.md)
+- **Your backups are kept.** Older FA and SVT copies are renamed, never overwritten.
+- **Open and unlocked:** open source (MIT code, CC0 names). Everything runs on your PC, with no account, activation or
+  hardware lock. Updates are optional.
 
 If you want one-click coding presets, guided fault-code help or service resets, paid suites are built for that.
 OpenLauncher doesn't try to be one.
 
-## Built to stay out of the way
-
-- **Layout-verified names:** BMW's names are only applied where a function's exact byte layout matches, so they never
-  land on bits that moved between software versions. A name that isn't proven for your CAFD version ends in ` (?)`;
-  see [Names and labels](@/e-sys/names-and-labels/index.md#names-ending-in).
-- **Read-only renaming:** names are changed in E-Sys's tree in memory only. Nothing is patched into E-Sys, and the
-  renaming never changes coding data or anything E-Sys sends to the car.
-- **Versioned FA / SVT backups:** every FA and SVT read from the car is saved, and older copies are kept rather than
-  overwritten.
-- **Open and unlocked:** open source (MIT code, CC0 names). Everything runs on your PC, with no account, activation or
-  hardware lock. Updates are optional.
-
-[Download OpenLauncher](https://github.com/shamair28/OpenCAFDMap/releases/latest) ·
-[Getting started](@/getting-started/_index.md) ·
-[GitHub](https://github.com/shamair28/OpenCAFDMap)
-
-OpenLauncher is free. If someone sold it to you, ask for your money back and grab it from GitHub.
+OpenLauncher is free. If someone sold it to you, ask for your money back and grab it from
+[GitHub](https://github.com/shamair28/OpenCAFDMap).
 
 Gas, sadly, isn't. If OpenLauncher saved you a trip to the dealer,
 <a class="kofi" href="https://ko-fi.com/shamair">top up the tank on Ko-fi</a>. It's completely optional:

@@ -1,7 +1,9 @@
 +++
-title = "Launcher updates"
+title = "Launcher updates (v3)"
 weight = 1
 +++
+
+*This page is about v3. v4 updates itself without the setup: see [Get v4](@/v4/install.md#updating).*
 
 **Update launcher** (under **Updates**) downloads the latest release's `OpenLauncher-Setup.bat` and runs it for the
 folder OpenLauncher is installed in, even if that isn't the default folder.

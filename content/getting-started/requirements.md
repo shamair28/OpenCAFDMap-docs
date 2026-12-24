@@ -4,8 +4,11 @@ weight = 1
 +++
 
 - **Windows** with **E-Sys** and its **psdzdata** (the psdzdata folder E-Sys is set up with).
-- **Python 3.10 or newer** with tkinter. The python.org installer includes it, and no extra packages are needed.
-  Setup can install Python for you with `winget`.
+- **v4:** nothing else, on Windows 10 or 11.
+- **v3:** **Python 3.10 or newer** with tkinter. The python.org installer includes it, and no extra packages are
+  needed. Setup can install Python for you with `winget`.
 
-E-Sys 25.10 (Java 11) and E-Sys 3.35.3 (Java 8) are tested. Other versions are tried rather than blocked; see
+E-Sys 25.10, 26.04, 26.10 and 3.35.3 are tested, but not every OpenLauncher version supports all of them; see
 [E-Sys versions](@/e-sys/versions.md).
+
+**Linux:** there's a [test build of v3.1.0](@/updating/v3-preview.md#linux-test-build) for BMW's own E-Sys for Linux.

@@ -3,7 +3,8 @@ title = "Before you open a pull request"
 weight = 3
 +++
 
-1. Press **Check contributions** in OpenLauncher (or run `python ocm\check_names.py --db`). There must be no errors,
+1. Press **Check contributions** in OpenLauncher (or run `OpenLauncher.exe check-names --db`, in v3
+   `python ocm\check_names.py --db`). There must be no errors,
    and your rows should match your DB.
 2. **Names and definition files only.** Never commit:
    - psdzdata or decrypted psdzdata files (BMW's own CAFD / FAFP XMLs);

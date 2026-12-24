@@ -17,3 +17,8 @@ A git clone follows `origin/main` instead of releases (or `origin/v3-testing` wh
 
 A clone has no `VERSION` file, so new launcher code alone doesn't make OpenLauncher re-apply names to your
 definitions; new definitions do. After pulling code that changes how names are applied, press **Apply names**.
+
+## v4
+v4 lives on the [`rust-test`](https://github.com/shamair28/OpenCAFDMap/tree/rust-test) branch, and a clone follows the
+branch it's on. **Update launcher** and **Force update** work the same way. If the program itself changed, OpenLauncher
+asks you to run `build.ps1`, which needs [Rust](https://rustup.rs/).

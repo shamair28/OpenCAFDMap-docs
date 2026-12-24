@@ -3,7 +3,7 @@ title = "DTC"
 weight = 5
 +++
 
-**v3.** DTC is part of OpenLauncher v3. On v2? See [Coming from v2](@/updating/v3-preview.md#coming-from-v2).
+DTC is part of OpenLauncher v3 and v4. On v2? See [Coming from v2](@/updating/v3-preview.md#coming-from-v2).
 
 Read the car's fault codes (DTCs) in E-Sys, and clear them after coding. E-Sys doesn't clear faults after **Code**;
 BimmerCode does, and DTC does the same.
@@ -48,6 +48,9 @@ same settings. You don't need to do anything. If E-Sys's connection can't be ope
 - The **Gateway** field shows the address DTC used. **From E-Sys** fills it from E-Sys's connection; you can also type
   an address, for example `tcp://169.254.0.8:6801`.
 - DTC doesn't start while E-Sys is busy (coding, flashing).
+
+In v4 DTC was rewritten and has only been tried with a simulated car so far. If you use it with a real one, please
+[tell us how it went](https://github.com/shamair28/OpenCAFDMap/discussions/30).
 
 ## Fault texts
 The texts ship with Open CAFD Map in `data\dtc\`, built from ISTA, and update through **Check for updates** in

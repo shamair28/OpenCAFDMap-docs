@@ -1,6 +1,6 @@
 +++
 title = "Names and definitions"
-weight = 6
+weight = 7
 sort_by = "weight"
 +++
 

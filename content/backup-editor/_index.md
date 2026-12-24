@@ -1,6 +1,6 @@
 +++
 title = "BimmerCode Backup Editor"
-weight = 5
+weight = 6
 sort_by = "weight"
 +++
 
@@ -9,6 +9,8 @@ backups are never touched.
 
 It works with BimmerCode backups from **iOS** (`<ECU>-<VIN>-<unix time>.cod`) and **Android** (`<VIN>_<ECU>.dat`).
 You don't need **Build definitions**: the editor builds definitions for just the CAFDs in your backups.
+
+It's in v3 and v4. In v4 it was redesigned, but works the same way; the screenshots here are from v3.
 
 - [Setup](@/backup-editor/setup.md)
 - [Using the editor](@/backup-editor/using/index.md)
