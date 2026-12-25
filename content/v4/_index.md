@@ -30,20 +30,35 @@ without Python. It's still in beta: once it has proven itself, it replaces v3.
 
 Everything in these docs applies to both, unless it says v3 or v4.
 
-## Coming in the next beta
-Already done in the [`rust-test`](https://github.com/shamair28/OpenCAFDMap/tree/rust-test) branch, not in a release
-yet:
-
+## New in beta 4
 - **E-Sys 3.35.3 gets everything E-Sys 25.x has:** the OpenLauncher section with all its tools, vehicle profile labels,
   the FA backup and names that are there with the file. **Build definitions** works there too. Only the FA Helper's
   **Check CAFDs** can't work with a current psdzdata, see [E-Sys 3.35](@/e-sys/versions.md#e-sys-3-35).
+- **Opens in virtual machines.** Hyper-V has no OpenGL 2.0, and OpenLauncher didn't open there. See
+  [Virtual machines](#virtual-machines).
 - **No more "Try anyway".** Cheat Sheet and FA Helper **Apply** work on every E-Sys version, without a setting.
+- **Tidier windows.** Cards, text fields, lists and buttons line up.
+
+All changes are in the [release notes](https://github.com/shamair28/OpenCAFDMap/releases/tag/v4.0.0-beta.4).
+
+## Virtual machines
+OpenLauncher draws its windows with OpenGL. Where there's no OpenGL 2.0, as in a Hyper-V virtual machine, it switches by
+itself to the Direct3D that's part of Windows 10 and 11 and works without a graphics card. Scrolling is less smooth
+there. The Activity page says when that happened.
+
+If the window opens on your PC but looks wrong, start OpenLauncher like this:
+
+```
+OpenLauncher.exe --graphics software
+```
 
 ## Known issues
 - E-Sys doesn't start if its own folder has a space in the path (for example `C:\EC-Apps\E-Sys - Copy`). v3 has the
   same problem.
 
 ## Help us test
+- **Virtual machines.** Does OpenLauncher open? The missing OpenGL was only simulated on a normal PC.
+- **E-Sys 3.35, and other 3.x versions.** Do the names and the tools work?
 - **DTC and the FA / SVT backup with a car connected.** Both were rewritten, and so far they've only been tried with a
   simulated car.
 - **Cars other than the G20.** Open the same CAFD in v3 and v4: is a name missing or different?

@@ -12,14 +12,14 @@ the name data behind it.
 
 ## OpenLauncher v4
 
-![OpenLauncher v4: a dark window with Start E-Sys, status cards, Definitions and Updates](openlauncher-v4.0.0-beta.3.png)
+![OpenLauncher v4: a dark window with Start E-Sys, status cards, Definitions and Updates](openlauncher-v4.0.0-beta.4.png)
 
 v4 is OpenLauncher rewritten from the ground up in Rust. It's in beta, and it's going to replace v3.
 
 - **One program.** Extract it and start `OpenLauncher.exe`. No Python, no setup.
 - **Much faster in E-Sys.** Names are there as soon as a file opens. In v3 they follow 0.7 to 2.8 seconds later, and
   E-Sys freezes while they're added.
-- **E-Sys 25.x and 26.x**, with nothing extra to turn on or download.
+- **E-Sys 3.35, 25.x and 26.x**, with nothing extra to turn on or download.
 - **Updates itself.** Press **Update launcher**. If a new version doesn't start, the one you had is put back.
 - **The same names as v3**, checked on 4,460 CAFDs, and the same tools.
 
@@ -34,7 +34,7 @@ v4 is OpenLauncher rewritten from the ground up in Rust. It's in beta, and it's 
 | **Needs** | nothing else | Python 3.10 or newer (setup installs it) |
 | **Names in E-Sys 25.10** | with the file | 0.7 to 2.8 seconds after it |
 | **E-Sys 26.x** | yes | from [v3.1.0](@/updating/v3-preview.md#v3-1-0-beta), which is still a preview |
-| **Tools in E-Sys** | all of them | all of them |
+| **Tools in E-Sys** | all of them, in E-Sys 3.35 too | all of them, in E-Sys 25.x and 26.x |
 | **Installs to** | any new folder, next to v3 | `%LOCALAPPDATA%\OpenCAFDMap` |
 
 You can have both: they don't touch each other. Name updates reach both at the same time.

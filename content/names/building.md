@@ -23,7 +23,7 @@ ISTA's own, encrypted DiagDocDb), the build says so and uses the option titles t
 By default it exports the newest 3 versions of each CAFD plus the versions in your E-Sys SVT, CAF and NCD folders and
 your BimmerCode backups. **Export every CAFD version** in [Settings](@/getting-started/settings.md) exports them all.
 
-With E-Sys 3.35.3 a full build doesn't work yet; see [E-Sys 3.35](@/e-sys/versions.md#e-sys-3-35).
+In v3, a full build doesn't work with E-Sys 3.35.3; see [E-Sys 3.35](@/e-sys/versions.md#e-sys-3-35).
 
 ## Apply names
 After you edit names (`my_names.tsv`, `names\*.tsv`) press **Apply names**. It takes a few seconds, refreshes the

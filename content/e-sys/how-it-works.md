@@ -29,7 +29,7 @@ OpenLauncher when you want the names.
 
 | | v4 | v3 |
 |---|---|---|
-| What it is | Compiled Java: `esys\openlauncher-agent.jar` ([source](https://github.com/shamair28/OpenCAFDMap/tree/rust-test/agent)). In beta 3 for E-Sys 25.x and 26.x; E-Sys 3.x follows with the next beta | Scripts (`esys\bootstrap.js`, `agent.js`, ...), run by Nashorn, Java's old script engine |
+| What it is | Compiled Java: `esys\openlauncher-agent.jar` ([source](https://github.com/shamair28/OpenCAFDMap/tree/rust-test/agent)). For E-Sys 3.x, 25.x and 26.x | Scripts (`esys\bootstrap.js`, `agent.js`, ...), run by Nashorn, Java's old script engine |
 | When names are put on | The moment E-Sys shows a file, before it's drawn | When it looks through E-Sys's windows the next time, about once a second |
 | Decrypting a CAFD you open | From your psdzdata, with the PsdZ of the E-Sys that's running | Saved as E-Sys loaded it |
 

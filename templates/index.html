@@ -22,7 +22,7 @@
     <link rel="apple-touch-icon" href="{{ get_url(path="favicon.png") | safe }}">
     {% if page %}{% set og_title = page.title %}{% elif section and section.title %}{% set og_title = section.title %}{% else %}{% set og_title = config.title %}{% endif %}
     {% if page and page.description %}{% set og_desc = page.description %}{% else %}{% set og_desc = config.description %}{% endif %}
-    {% set og_image = get_url(path="home/openlauncher-v4.0.0-beta.3.png") %}
+    {% set og_image = get_url(path="home/openlauncher-v4.0.0-beta.4.png") %}
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="{{ config.title }}">
     <meta property="og:title" content="{% if og_title == "Home" %}OpenLauncher for E-Sys | {{ config.title }}{% else %}{{ og_title }} | {{ config.title }}{% endif %}">

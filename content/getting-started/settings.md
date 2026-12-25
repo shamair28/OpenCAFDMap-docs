@@ -19,7 +19,7 @@ Settings are saved to `config.json` next to OpenLauncher. It isn't shared and is
 | **Cheat sheets** | Extra FDL cheat-sheet XMLs you have. The public community sheets are already included. Imported locally only, never shared. |
 | **ISTA DiagDocDb** | Optional: a decrypted ISTA database for factory option titles. The line under it shows whether the file can be used: ISTA's own DiagDocDb is encrypted, and only a decrypted copy works. Without one, the option titles that ship with Open CAFD Map are used. |
 | **Export every CAFD version** | Exports all versions instead of the newest 3 plus the versions in your E-Sys folders and backups. |
-| **Try anyway** | Allows **Apply** in the Cheat Sheet and the FA Helper on E-Sys versions OpenLauncher wasn't tested with. Gone in the next v4 beta: Apply works on every version there. |
+| **Try anyway** | v3 only: allows **Apply** in the Cheat Sheet and the FA Helper on E-Sys versions OpenLauncher wasn't tested with. In v4 Apply works on every version. |
 
 ## Launch options
 Under **Start E-Sys**, **Launch options** chooses what E-Sys gets when OpenLauncher starts it. Changes apply from the

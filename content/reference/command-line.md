@@ -18,7 +18,8 @@ OpenLauncher.exe bc-tool show latest:BDC_BODY3 --group 3221
 OpenLauncher.exe cod-import --sheet                BimmerCode backup diffs -> a sheet to name
 OpenLauncher.exe check-names --db                  which names match your DB
 OpenLauncher.exe updater [--update]                check for (or install) definition updates
-OpenLauncher.exe updater --launcher [--update] [--tag v4.0.0-beta.3]   the same for OpenLauncher itself
+OpenLauncher.exe updater --launcher [--update] [--tag v4.0.0-beta.4]   the same for OpenLauncher itself
+OpenLauncher.exe --graphics software               draw the window without the graphics card
 ```
 
 ## v3

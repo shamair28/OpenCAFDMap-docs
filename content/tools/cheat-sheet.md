@@ -31,5 +31,5 @@ Each entry is checked against the open CAFD version:
   byte for byte. Only the NCD open in the editor changes, and E-Sys marks it as modified. Saving and coding stay with
   you. Steps that don't fit are skipped and listed.
 
-**Apply** is held back on E-Sys versions OpenLauncher wasn't tested with, until the next v4 beta; see
+In v3, **Apply** is held back on E-Sys versions OpenLauncher wasn't tested with; see
 [Other versions](@/e-sys/versions.md#other-versions).

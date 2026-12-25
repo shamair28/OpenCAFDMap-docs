@@ -5,8 +5,8 @@ sort_by = "weight"
 +++
 
 E-Sys started by OpenLauncher has an **OpenLauncher** section at the bottom of its left navigation bar. It's only in
-E-Sys started by OpenLauncher, on E-Sys 25.x and 26.x (and 3.35.3 with the next v4 beta: see
-[E-Sys versions](@/e-sys/versions.md)).
+E-Sys started by OpenLauncher, on E-Sys 25.x and 26.x, and with v4 on 3.35.3 too: see
+[E-Sys versions](@/e-sys/versions.md).
 
 - [Compare NCD](@/tools/compare-ncd.md): two NCD files side by side, with names and value labels
 - [Cheat Sheet](@/tools/cheat-sheet.md): E-Sys's FDL Editor next to every cheat sheet entry for the open CAFD

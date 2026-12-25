@@ -4,7 +4,7 @@ weight = 1
 +++
 
 - **Windows** with **E-Sys** and its **psdzdata** (the psdzdata folder E-Sys is set up with).
-- **v4:** nothing else, on Windows 10 or 11.
+- **v4:** nothing else, on Windows 10 or 11. It also opens in a [virtual machine](@/v4/_index.md#virtual-machines).
 - **v3:** **Python 3.10 or newer** with tkinter. The python.org installer includes it, and no extra packages are
   needed. Setup can install Python for you with `winget`.
 
