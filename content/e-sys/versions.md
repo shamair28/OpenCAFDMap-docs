@@ -3,7 +3,7 @@ title = "E-Sys versions"
 weight = 3
 +++
 
-| E-Sys | Java | v4 (beta 4) | v3.1.0 (beta) | v3.0.1 (stable) |
+| E-Sys | Java | v4 (beta 5) | v3.1.0 (beta) | v3.0.1 (stable) |
 |---|---|---|---|---|
 | 26.04, 26.10 | 17 | Everything | Everything | Only with the [3.0.1.2 side build](#e-sys-26-x-with-v3-0-1) |
 | 25.10 | 11 | Everything | Everything | Everything |

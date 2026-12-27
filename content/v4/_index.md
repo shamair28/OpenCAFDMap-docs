@@ -30,6 +30,13 @@ without Python. It's still in beta: once it has proven itself, it replaces v3.
 
 Everything in these docs applies to both, unless it says v3 or v4.
 
+## New in beta 5
+- **Every value can be chosen again.** In E-Sys 25.x and 26.x, the drop-down for values with a long name stayed blank
+  ([issue 40](https://github.com/shamair28/OpenCAFDMap/issues/40)). On an older version, see
+  [Blank drop-down](@/e-sys/logs.md#blank-drop-down) for a way around it.
+
+That's the only change ([release notes](https://github.com/shamair28/OpenCAFDMap/releases/tag/v4.0.0-beta.5)).
+
 ## New in beta 4
 - **E-Sys 3.35.3 gets everything E-Sys 25.x has:** the OpenLauncher section with all its tools, vehicle profile labels,
   the FA backup and names that are there with the file. **Build definitions** works there too. Only the FA Helper's

@@ -12,7 +12,7 @@ the name data behind it.
 
 ## OpenLauncher v4
 
-![OpenLauncher v4: a dark window with Start E-Sys, status cards, Definitions and Updates](openlauncher-v4.0.0-beta.4.png)
+![OpenLauncher v4: a dark window with Start E-Sys, status cards, Definitions and Updates](openlauncher-v4.0.0-beta.5.png)
 
 v4 is OpenLauncher rewritten from the ground up in Rust. It's in beta, and it's going to replace v3.
 
