@@ -9,7 +9,7 @@ There are two versions to choose from: see [Which one should I get?](@/home/_ind
 Download **`OpenCAFDMap.zip`** from the newest
 [v4 pre-release](https://github.com/shamair28/OpenCAFDMap/releases?q=v4+prerelease%3Atrue&expanded=true), extract it
 into a new folder and start **`OpenLauncher.exe`**. The steps, updating and going back are in
-[Get v4](@/v4/install.md).
+[Get v4](@/v4/install.md). Coming from v3.1.0? **Updates → Try OpenLauncher v4** does it for you.
 
 ## v3 (stable)
 1. On the [Releases](https://github.com/shamair28/OpenCAFDMap/releases/latest) page, download

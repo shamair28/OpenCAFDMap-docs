@@ -18,7 +18,7 @@ with the last lines of `esys.log`.
 
 ## Blank drop-down
 In E-Sys 25.x and 26.x, the drop-down of a value can stay blank when you edit it. That happens when OpenLauncher's value
-names are too long for the space E-Sys gives the list. It's fixed in v4.0.0-beta.5 and v3.1.0-beta.3. On an older version,
+names are too long for the space E-Sys gives the list. It's fixed in v3.1.0 and v4.0.0-beta.5. On an older version,
 type the value in yourself:
 
 1. Open the `wert_` entry you want. It shows its code, for example `Werte=01`.

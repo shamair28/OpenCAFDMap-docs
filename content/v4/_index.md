@@ -17,7 +17,7 @@ without Python. It's still in beta: once it has proven itself, it replaces v3.
 | Program | one `OpenLauncher.exe` | Python program, needs Python 3.10 or newer |
 | Install | extract a zip anywhere | `OpenLauncher-Setup.bat` |
 | Inside E-Sys | a compiled Java agent | JavaScript, run by Java's old script engine |
-| E-Sys 26.x | works, no extra download | from v3.1.0 (preview), downloads that script engine once |
+| E-Sys 26.x | works, no extra download | from v3.1.0, downloads that script engine once |
 | Launcher updates | downloads, checks and swaps itself, and undoes it if the new version doesn't start | runs the setup again |
 | BimmerCode Backup Editor | redesigned, same functions | the original one |
 | Command line | built in: `OpenLauncher.exe --help` | Python scripts in `ocm\` |

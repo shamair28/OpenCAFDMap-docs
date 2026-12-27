@@ -30,14 +30,15 @@ v4 is OpenLauncher rewritten from the ground up in Rust. It's in beta, and it's 
 
 | | v4 (beta) | v3 (stable) |
 |---|---|---|
-| **Get it if** | you want the speed, or E-Sys 26.x, and don't mind reporting a bug | you want the stable version |
+| **Get it if** | you want the speed and don't mind reporting a bug | you want the stable version |
 | **Needs** | nothing else | Python 3.10 or newer (setup installs it) |
 | **Names in E-Sys 25.10** | with the file | 0.7 to 2.8 seconds after it |
-| **E-Sys 26.x** | yes | from [v3.1.0](@/updating/v3-preview.md#v3-1-0-beta), which is still a preview |
+| **E-Sys 26.x** | yes | yes |
 | **Tools in E-Sys** | all of them, in E-Sys 3.35 too | all of them, in E-Sys 25.x and 26.x |
 | **Installs to** | any new folder, next to v3 | `%LOCALAPPDATA%\OpenCAFDMap` |
 
-You can have both: they don't touch each other. Name updates reach both at the same time.
+You can have both: they don't touch each other. In v3.1.0, **Updates → Try OpenLauncher v4** sets v4 up next to your v3,
+with your settings. Name updates reach both at the same time.
 
 [Get v3](@/getting-started/install.md) · On v2? See [Coming from v2](@/updating/v3-preview.md#coming-from-v2)
 

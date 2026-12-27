@@ -5,6 +5,12 @@ weight = 1
 
 You need **Windows 10 or 11** with **E-Sys** and its **psdzdata**. Nothing else.
 
+## From v3
+In OpenLauncher 3.1.0 or newer: **Updates → Try OpenLauncher v4**. It downloads the newest v4 into its own folder
+(`OpenLauncher4`, next to your v3), checks it, copies your settings and `my_names.tsv`, and puts a shortcut on your
+desktop. Your v3 stays as it is. Once v4 is there, the same button starts it.
+
+## By hand
 1. Download **`OpenCAFDMap.zip`** from the newest
    [v4 pre-release](https://github.com/shamair28/OpenCAFDMap/releases?q=v4+prerelease%3Atrue&expanded=true).
 2. Extract it into a **new folder**, not over your v3 install.
@@ -14,7 +20,7 @@ You need **Windows 10 or 11** with **E-Sys** and its **psdzdata**. Nothing else.
    **Start E-Sys**. The rest is the same as in [First start](@/getting-started/first-start.md).
 
 **Using your v3 settings:** copy `config.json` from your v3 folder before you start v4. v4 makes its own `workspace\`.
-If you have your own names, copy `workspace\my_names.tsv` too.
+If you have your own names, copy `workspace\my_names.tsv` too. The button above does both for you.
 
 ## Updating
 OpenLauncher checks for a new version when it opens. Close E-Sys and press **Update launcher**:
