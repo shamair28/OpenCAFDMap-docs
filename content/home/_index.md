@@ -14,7 +14,8 @@ the name data behind it.
 
 ![OpenLauncher v4: a dark window with Start E-Sys, status cards, Definitions and Updates](openlauncher-v4.0.0-beta.5.png)
 
-v4 is OpenLauncher rewritten from the ground up in Rust. It's in beta, and it's going to replace v3.
+v4 is OpenLauncher rewritten from the ground up in Rust. It's in beta, and it's going to replace v3. Beta 5 is also the
+release candidate for v4.0.0.
 
 - **One program.** Extract it and start `OpenLauncher.exe`. No Python, no setup.
 - **Much faster in E-Sys.** Names are there as soon as a file opens. In v3 they follow 0.7 to 2.8 seconds later, and

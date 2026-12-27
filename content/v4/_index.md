@@ -5,7 +5,8 @@ sort_by = "weight"
 +++
 
 OpenLauncher v4 is the launcher rewritten in Rust, with a new part inside E-Sys. It does what v3 does, faster and
-without Python. It's still in beta: once it has proven itself, it replaces v3.
+without Python. It's still in beta: once it has proven itself, it replaces v3. Beta 5 is also the **release candidate**:
+if nothing serious turns up, it becomes v4.0.0.
 
 - [Get v4, update it, go back](@/v4/install.md)
 - [Speed](@/v4/speed.md)
